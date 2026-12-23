@@ -2,7 +2,7 @@
 
 **Cybersecurity analyst building defensive security automation for AI, AppSec, compliance, and incident response.**
 
-Former Army combat medic and current cybersecurity practitioner focused on practical tools that make risk visible: scanners, linters, audit normalizers, detection helpers, and security dashboards that a team can actually run.
+Former Army combat medic and current cybersecurity practitioner focused on practical tools that make risk visible: scanners, linters, audit normalizers, and detection helpers that a team can actually run.
 
 <a href="https://www.linkedin.com/in/benjamin-k-rhodes/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://tryhackme.com/r/p/slimeyskeleton"><img src="https://img.shields.io/badge/-TryHackMe-212C42?&style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
@@ -12,9 +12,9 @@ Former Army combat medic and current cybersecurity practitioner focused on pract
 ## What I Build
 
 - **AI security controls** — prompt-injection checks, PII redaction, model integrity checks, agent audit tooling, and guardrails for AI-enabled workflows.
-- **Secure SDLC / DevSecOps tooling** — secret detection, SBOM verification, IaC linting, CI security checks, and least-privilege analyzers.
+- **Secure SDLC / DevSecOps tooling** — secret detection, IaC linting, and least-privilege analyzers.
 - **Compliance-aware automation** — small tools that map technical findings to PCI DSS, NIST CSF, access control, logging, and data protection outcomes.
-- **Detection and response support** — normalized audit logs, dashboards, and playbook-friendly outputs for triage and investigation.
+- **Detection and response support** — normalized audit logs and analyst-readable outputs for triage and investigation.
 
 My goal with this portfolio is simple: show that I can reduce risk in a large organization by building tools that are documented, testable, and easy for security teams to adopt.
 
@@ -34,7 +34,7 @@ My goal with this portfolio is simple: show that I can reduce risk in a large or
 
 - **[agent-audit-normalizer](https://github.com/benjaminrhodes/agent-audit-normalizer)** — Normalizes AI-agent audit logs into a consistent format for review and downstream analysis.
   - **Signal:** AI governance, auditability, incident response readiness.
-  - **Evidence:** JSON/CSV/plain-text parsing, CLI, tests, CI.
+  - **Evidence:** JSON/CSV/plain-text parsing, CLI, tests.
 
 ### Compliance, Cloud, and Secure SDLC
 
@@ -44,24 +44,16 @@ My goal with this portfolio is simple: show that I can reduce risk in a large or
 
 - **[cardholder-data-discovery](https://github.com/benjaminrhodes/cardholder-data-discovery)** — Scans files/logs for payment card numbers and masks findings for safe reporting.
   - **Signal:** PCI DSS data discovery, sensitive-data handling.
-  - **Evidence:** Luhn validation, masked output, tests, CI.
-
-- **[sbom-signature-verifier](https://github.com/benjaminrhodes/sbom-signature-verifier)** — Verifies SBOM package integrity and signatures for SPDX/CycloneDX workflows.
-  - **Signal:** Software supply-chain security, SBOM integrity, build trust.
-  - **Evidence:** CLI, checksum/signature verification, tests, CI.
-
-- **[security-dashboard](https://github.com/benjaminrhodes/security-dashboard)** — Multi-domain dashboard concept tying together security tool outputs.
-  - **Signal:** Executive reporting, risk visibility, portfolio integration.
-  - **Evidence:** Python implementation, tests, CI; roadmap includes richer reporting views.
+  - **Evidence:** Luhn validation, masked output, tests.
 
 ---
 
 ## Public-Company Security Signals
 
-- **NIST CSF:** Identify, Protect, Detect, Respond themes show up across data discovery, secure configuration, audit logging, and incident-response support tools.
-- **MITRE ATT&CK / Detection Engineering:** Projects emphasize detection logic, normalized evidence, and analyst-readable output rather than only toy scripts.
+- **NIST CSF:** Identify, Protect, Detect, Respond themes show up across data discovery, configuration review, audit logging, and incident-response support tools.
+- **Detection Engineering:** Projects emphasize detection logic, normalized evidence, and analyst-readable output rather than only toy scripts.
 - **PCI DSS:** Payment-data discovery and IaC compliance tooling demonstrate how technical controls connect to regulated environments.
-- **Secure SDLC:** Repositories use tests, CI, security documentation, and dependency-aware project structure where practical.
+- **Secure SDLC:** Repositories include tests, security documentation, and dependency-aware project structure where practical. Selected flagship projects also have passing CI runs.
 - **AI Governance:** AI-security projects focus on prompt injection, privacy redaction, model integrity, permissions, memory, and auditability.
 
 ---
@@ -83,17 +75,14 @@ Certifications available upon request.
 
 ## Full Security Engineering Portfolio
 
-I completed a 30-project security engineering challenge across crypto, payments/PCI DSS, AI security, and AI-agent security. The strongest projects are featured above; the full index is below for breadth.
+I completed a 23-project security engineering challenge across crypto, payments/PCI DSS, AI security, and AI-agent security. The strongest projects are featured above; the full index is below for breadth.
 
 ### Crypto Security
 
 - [mnemonic-analyzer](https://github.com/benjaminrhodes/mnemonic-analyzer) — Mnemonic phrase entropy analyzer.
-- [secret-linter](https://github.com/benjaminrhodes/secret-linter) — Detects accidentally committed crypto secrets.
-- [tx-anomaly-detector](https://github.com/benjaminrhodes/tx-anomaly-detector) — Blockchain transaction anomaly detection.
 - [smart-contract-checker](https://github.com/benjaminrhodes/smart-contract-checker) — Solidity static analyzer.
 - [seed-phrase-scanner](https://github.com/benjaminrhodes/seed-phrase-scanner) — Phishing page detector.
 - [crypto-price-integrity](https://github.com/benjaminrhodes/crypto-price-integrity) — Oracle integrity verifier.
-- [wallet-address-validator](https://github.com/benjaminrhodes/wallet-address-validator) — Wallet format validator.
 
 ### Payments / PCI DSS
 
@@ -101,7 +90,6 @@ I completed a 30-project security engineering challenge across crypto, payments/
 - [pci-dss-iac-linter](https://github.com/benjaminrhodes/pci-dss-iac-linter) — IaC to PCI DSS mapper.
 - [log-retention-auditor](https://github.com/benjaminrhodes/log-retention-auditor) — Log retention compliance checker.
 - [pan-masking-validator](https://github.com/benjaminrhodes/pan-masking-validator) — Credit-card masking validator.
-- [tls-config-auditor](https://github.com/benjaminrhodes/tls-config-auditor) — TLS hardening checker.
 - [vendor-risk-checklist](https://github.com/benjaminrhodes/vendor-risk-checklist) — Vendor assessment generator.
 - [access-control-checker](https://github.com/benjaminrhodes/access-control-checker) — IAM policy least-privilege analyzer.
 
@@ -120,7 +108,6 @@ I completed a 30-project security engineering challenge across crypto, payments/
 - [tool-sandbox-policy](https://github.com/benjaminrhodes/tool-sandbox-policy) — File/network access policies.
 - [secrets-boundary-test](https://github.com/benjaminrhodes/secrets-boundary-test) — Secret leakage tests.
 - [agent-audit-normalizer](https://github.com/benjaminrhodes/agent-audit-normalizer) — Agent log normalizer.
-- [sbom-signature-verifier](https://github.com/benjaminrhodes/sbom-signature-verifier) — SBOM integrity verification.
 - [agent-memory-redaction](https://github.com/benjaminrhodes/agent-memory-redaction) — PII redaction for agent memory.
 - [agent-permission-analyzer](https://github.com/benjaminrhodes/agent-permission-analyzer) — Permission scope analyzer.
 - [tool-rate-limiter](https://github.com/benjaminrhodes/tool-rate-limiter) — Agent tool rate limiter.
